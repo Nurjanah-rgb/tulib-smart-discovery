@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "TULIB Smart Discovery",
+    "slug": "tulib-smart-discovery",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F8F7F2"
+    },
+    "android": {
+      "package": "id.tuban.tulibsmartdiscovery",
+      "adaptiveIcon": {
+        "backgroundColor": "#3448A8"
+      }
+    },
+    "ios": {
+      "supportsTablet": false
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
