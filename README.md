@@ -155,11 +155,11 @@ Dokumen tersebut menjelaskan penggunaan aplikasi, navigasi antarmuka, serta pand
 
 ## Download Application
 
-Versi aplikasi yang telah dirilis dapat diakses melalui halaman GitHub Releases.
+Download APK:
+[ TuliB Smart Discovery v1.0.0 ](LINK_RELEASE_GITHUB)
 
-**[View All Releases](https://github.com/Nurjanah-rgb/tulib-smart-discovery/releases)**
-
-File instalasi Android (APK) akan tersedia pada bagian Assets setelah release dipublikasikan.
+Pastikan mengizinkan instalasi aplikasi dari sumber ini
+pada perangkat Android jika diminta.
 
 ## Project Repository
 
