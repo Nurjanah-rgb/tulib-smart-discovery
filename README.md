@@ -156,7 +156,7 @@ Dokumen tersebut menjelaskan penggunaan aplikasi, navigasi antarmuka, serta pand
 ## Download Application
 
 Download APK:
-[ TuliB Smart Discovery v1.0.0 ](sha256:c181294f6916675a894fb01d9775e7957734ddb27912ff8bd91b85cfe79782c7)
+[ TuliB Smart Discovery v1.0.0 ](https://github.com/Nurjanah-rgb/tulib-smart-discovery/releases/tag/v1.0.0)
 
 Pastikan mengizinkan instalasi aplikasi dari sumber ini
 pada perangkat Android jika diminta.
