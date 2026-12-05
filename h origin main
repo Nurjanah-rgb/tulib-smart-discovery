@@ -1,0 +1,257 @@
+[1mdiff --git a/README.md b/README.md[m
+[1mindex 8c4a78f..d69f034 100644[m
+[1m--- a/README.md[m
+[1m+++ b/README.md[m
+[36m@@ -1,24 +1,178 @@[m
+[31m-# TULIB Smart Discovery[m
+[32m+[m[32m# TuliB Smart Discovery[m
+ [m
+[31m-Aplikasi Android berbasis Expo + React Native yang mengimplementasikan delapan alur utama berdasarkan referensi visual: Beranda, Baca Buku, Detail Buku, Konfirmasi Peminjaman, Jelajahi, Cari Buku, Koleksi Saya, dan Profil.[m
+[32m+[m[32m**Aplikasi Perpustakaan Digital untuk Menjelajahi, Menemukan, dan Mengelola Koleksi Buku.**[m
+ [m
+[31m-## Menjalankan aplikasi[m
+[32m+[m[32mTuliB Smart Discovery merupakan aplikasi perpustakaan digital berbasis mobile yang dikembangkan untuk memudahkan pengguna dalam menemukan dan menjelajahi koleksi buku. Aplikasi ini menyediakan fitur pencarian, penjelajahan berdasarkan kategori, pengelolaan koleksi pribadi, serta akses berdasarkan peran pengguna dan administrator.[m
+ [m
+[31m-1. Pasang Node.js LTS dan Expo Go pada perangkat Android.[m
+[31m-2. Ekstrak folder proyek, lalu jalankan `npm install`.[m
+[31m-3. Jalankan `npm start`.[m
+[31m-4. Pindai QR dari terminal menggunakan Expo Go. Untuk emulator Android gunakan `npm run android` (Android Studio/emulator perlu tersedia).[m
+[32m+[m[32m---[m
+ [m
+[31m-## Fitur yang sudah diimplementasikan[m
+[32m+[m[32m## About the Project[m
+ [m
+[31m-- Navigasi utama lima tab dan navigasi halaman detail/konfirmasi/baca.[m
+[31m-- Katalog contoh terpusat dengan enam buku, kategori, penulis, penerbit, ketersediaan, dan metadata.[m
+[31m-- Pencarian berdasarkan judul, penulis, penerbit; filter cepat; panel filter.[m
+[31m-- Wishlist, peminjaman lokal, koleksi dipinjam, dan progres membaca.[m
+[31m-- Pengaturan profil, notifikasi, dan tampilan.[m
+[31m-- Persistensi status lokal melalui AsyncStorage.[m
+[31m-- Komponen cover buku, kartu, navigasi, dan token warna reusable.[m
+[32m+[m[32mTuliB Smart Discovery dikembangkan sebagai solusi perpustakaan digital yang mengintegrasikan pengelolaan koleksi buku dengan pengalaman penggunaan melalui perangkat mobile.[m
+ [m
+[31m-## Batasan integrasi[m
+[32m+[m[32mAplikasi menyediakan dua jenis akses utama, yaitu **Pengguna** dan **Admin**, dengan antarmuka serta menu yang disesuaikan berdasarkan hak akses masing-masing.[m
+ [m
+[31m-Data katalog dan transaksi adalah data simulasi lokal. Belum terhubung ke katalog, autentikasi anggota, inventaris, atau layanan peminjaman resmi Perpustakaan Umum Daerah Tuban. Filter kategori/tahun pada panel filter masih berupa kontrol tampilan awal; filter cepat sudah berfungsi. Edit profil, daftar isi, serta beberapa pengaturan lanjutan masih membutuhkan implementasi lanjutan/backend.[m
+[32m+[m[32m## Features[m
+[32m+[m
+[32m+[m[32m### User Features[m
+[32m+[m
+[32m+[m[32m- **User Authentication** – Registrasi dan login akun pengguna.[m
+[32m+[m[32m- **Home Dashboard** – Menampilkan rekomendasi dan informasi koleksi buku.[m
+[32m+[m[32m- **Book Discovery** – Menjelajahi buku berdasarkan kategori dan topik.[m
+[32m+[m[32m- **Book Search** – Mencari buku berdasarkan judul, penulis, penerbit, atau kategori.[m
+[32m+[m[32m- **Book Filters** – Memfilter koleksi berdasarkan ketersediaan, format, dan waktu penerbitan.[m
+[32m+[m[32m- **My Collection** – Mengakses koleksi buku dan wishlist.[m
+[32m+[m[32m- **User Profile** – Melihat informasi profil dan aktivitas pengguna.[m
+[32m+[m[32m- **Guest Access** – Mengakses katalog melalui mode tamu jika tersedia.[m
+[32m+[m
+[32m+[m[32m### Admin Features[m
+[32m+[m
+[32m+[m[32m- **Admin Access** – Akses aplikasi berdasarkan hak administrator.[m
+[32m+[m[32m- **Book Management** – Mengakses fitur pengelolaan katalog buku.[m
+[32m+[m[32m- **Catalog Administration** – Mengelola informasi koleksi buku sesuai hak akses yang diberikan.[m
+[32m+[m
+[32m+[m[32m## Application Screenshots[m
+[32m+[m
+[32m+[m[32mBerikut beberapa tampilan aplikasi TuliB Smart Discovery.[m
+[32m+[m
+[32m+[m[32m### Authentication[m
+[32m+[m
+[32m+[m[32m| Login | Register |[m
+[32m+[m[32m|:---:|:---:|[m
+[32m+[m[32m| ![Login](docs/screenshots/login.jpg) | ![Register](docs/screenshots/registrasi-akun.jpg) |[m
+[32m+[m
+[32m+[m[32m### User Interface[m
+[32m+[m
+[32m+[m[32m| Home Dashboard | Book Discovery |[m
+[32m+[m[32m|:---:|:---:|[m
+[32m+[m[32m| ![Home](docs/screenshots/beranda-pengguna.jpg) | ![Discovery](docs/screenshots/jelajahi-buku.jpg) |[m
+[32m+[m
+[32m+[m[32m| Book Search | My Collection |[m
+[32m+[m[32m|:---:|:---:|[m
+[32m+[m[32m| ![Search](docs/screenshots/pencarian-buku.jpg) | ![Collection](docs/screenshots/koleksi-saya.jpg) |[m
+[32m+[m
+[32m+[m[32m### User and Admin Profile[m
+[32m+[m
+[32m+[m[32m| User Profile | Admin Profile |[m
+[32m+[m[32m|:---:|:---:|[m
+[32m+[m[32m| ![User Profile](docs/screenshots/profil-pengguna.jpg) | ![Admin Profile](docs/screenshots/profil-admin.jpg) |[m
+[32m+[m
+[32m+[m[32m## Technology Stack[m
+[32m+[m
+[32m+[m[32mTeknologi utama yang digunakan dalam pengembangan aplikasi:[m
+[32m+[m
+[32m+[m[32m| Technology | Description |[m
+[32m+[m[32m|---|---|[m
+[32m+[m[32m| React Native | Mobile application development |[m
+[32m+[m[32m| Expo | Development and application runtime |[m
+[32m+[m[32m| TypeScript | Programming language |[m
+[32m+[m[32m| Supabase | Backend services and database |[m
+[32m+[m
+[32m+[m[32m## Getting Started[m
+[32m+[m
+[32m+[m[32mIkuti langkah berikut untuk menjalankan project secara lokal.[m
+[32m+[m
+[32m+[m[32m### Prerequisites[m
+[32m+[m
+[32m+[m[32mPastikan perangkat telah memiliki:[m
+[32m+[m
+[32m+[m[32m- Node.js[m
+[32m+[m[32m- npm[m
+[32m+[m[32m- Expo Go atau Android Emulator[m
+[32m+[m[32m- Koneksi internet[m
+[32m+[m[32m- Konfigurasi project Supabase[m
+[32m+[m
+[32m+[m[32m### Installation[m
+[32m+[m
+[32m+[m[32m**1. Clone repository**[m
+[32m+[m
+[32m+[m[32m```bash[m
+[32m+[m[32mgit clone https://github.com/Nurjanah-rgb/tulib-smart-discovery.git[m
+[32m+[m[32m```[m
+[32m+[m
+[32m+[m[32m**2. Masuk ke direktori project**[m
+[32m+[m
+[32m+[m[32m```bash[m
+[32m+[m[32mcd tulib-smart-discovery[m
+[32m+[m[32m```[m
+[32m+[m
+[32m+[m[32m**3. Install dependencies**[m
+[32m+[m
+[32m+[m[32m```bash[m
+[32m+[m[32mnpm install[m
+[32m+[m[32m```[m
+[32m+[m
+[32m+[m[32m**4. Configure environment variables**[m
+[32m+[m
+[32m+[m[32mBuat file `.env` berdasarkan template `.env.example`.[m
+[32m+[m
+[32m+[m[32m```powershell[m
+[32m+[m[32mCopy-Item .env.example .env[m
+[32m+[m[32m```[m
+[32m+[m
+[32m+[m[32mIsi konfigurasi Supabase sesuai project yang digunakan.[m
+[32m+[m
+[32m+[m[32m**5. Start the application**[m
+[32m+[m
+[32m+[m[32m```bash[m
+[32m+[m[32mnpx expo start[m
+[32m+[m[32m```[m
+[32m+[m
+[32m+[m[32mUntuk menjalankan ulang dengan membersihkan cache:[m
+[32m+[m
+[32m+[m[32m```bash[m
+[32m+[m[32mnpx expo start -c[m
+[32m+[m[32m```[m
+[32m+[m
+[32m+[m[32mScan QR Code menggunakan Expo Go untuk membuka aplikasi pada perangkat yang kompatibel.[m
+[32m+[m
+[32m+[m[32m## Environment Configuration[m
+[32m+[m
+[32m+[m[32mAplikasi menggunakan environment variables untuk konfigurasi koneksi backend Supabase.[m
+[32m+[m
+[32m+[m[32mBuat file `.env` di root project dengan mengikuti format `.env.example`.[m
+[32m+[m
+[32m+[m[32mContoh variabel:[m
+[32m+[m
+[32m+[m[32m```env[m
+[32m+[m[32mEXPO_PUBLIC_SUPABASE_URL=[m
+[32m+[m[32mEXPO_PUBLIC_SUPABASE_ANON_KEY=[m
+[32m+[m[32m```[m
+[32m+[m
+[32m+[m[32m**Important:**[m
+[32m+[m[32m- Jangan mengunggah file `.env` ke repository publik.[m
+[32m+[m[32m- Jangan menyimpan Supabase Secret Key atau `service_role` key di aplikasi client.[m
+[32m+[m[32m- Variabel dengan prefix `EXPO_PUBLIC_` dapat diakses dari bundle aplikasi.[m
+[32m+[m[32m- Pastikan kebijakan Row Level Security (RLS) dikonfigurasi dengan benar.[m
+[32m+[m
+[32m+[m[32m## User Manual[m
+[32m+[m
+[32m+[m[32mPanduan lengkap penggunaan aplikasi tersedia dalam dokumen berikut:[m
+[32m+[m
+[32m+[m[32m**[TuliB Smart Discovery – User Manual (PDF)](docs/user-manual.pdf)**[m
+[32m+[m
+[32m+[m[32mDokumen tersebut menjelaskan penggunaan aplikasi, navigasi antarmuka, serta panduan fitur bagi pengguna dan administrator.[m
+[32m+[m
+[32m+[m[32m## Download Application[m
+[32m+[m
+[32m+[m[32mVersi aplikasi yang telah dirilis dapat diakses melalui halaman GitHub Releases.[m
+[32m+[m
+[32m+[m[32m**[View All Releases](https://github.com/Nurjanah-rgb/tulib-smart-discovery/releases)**[m
+[32m+[m
+[32m+[m[32mFile instalasi Android (APK) akan tersedia pada bagian Assets setelah release dipublikasikan.[m
+[32m+[m
+[32m+[m[32m## Project Repository[m
+[32m+[m
+[32m+[m[32mSource code dan dokumentasi pengembangan tersedia di:[m
+[32m+[m
+[32m+[m[32m[GitHub – TuliB Smart Discovery](https://github.com/Nurjanah-rgb/tulib-smart-discovery)[m
+[32m+[m
+[32m+[m[32m## Author[m
+[32m+[m
+[32m+[m[32m**Nurjanah**[m
+[32m+[m
+[32m+[m[32mDeveloper of TuliB Smart Discovery.[m
+[32m+[m
+[32m+[m[32m---[m
+[32m+[m
+[32m+[m[32m© 2026 TuliB Smart Discovery. All rights reserved.[m
+\ No newline at end of file[m
+[1mdiff --git a/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.07.47 PM.jpeg b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.07.47 PM.jpeg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..db85c75[m
+Binary files /dev/null and b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.07.47 PM.jpeg differ
+[1mdiff --git a/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.07.48 PM.jpeg b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.07.48 PM.jpeg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..7665766[m
+Binary files /dev/null and b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.07.48 PM.jpeg differ
+[1mdiff --git a/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.07.49 PM.jpeg b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.07.49 PM.jpeg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..184dc48[m
+Binary files /dev/null and b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.07.49 PM.jpeg differ
+[1mdiff --git a/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.07.58 PM.jpeg b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.07.58 PM.jpeg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..313e6e7[m
+Binary files /dev/null and b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.07.58 PM.jpeg differ
+[1mdiff --git a/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.01 PM.jpeg b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.01 PM.jpeg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..84a6138[m
+Binary files /dev/null and b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.01 PM.jpeg differ
+[1mdiff --git a/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.08 PM.jpeg b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.08 PM.jpeg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..84fa0e1[m
+Binary files /dev/null and b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.08 PM.jpeg differ
+[1mdiff --git a/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.10 PM.jpeg b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.10 PM.jpeg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..23d4290[m
+Binary files /dev/null and b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.10 PM.jpeg differ
+[1mdiff --git a/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.13 PM.jpeg b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.13 PM.jpeg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..0fe0a16[m
+Binary files /dev/null and b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.13 PM.jpeg differ
+[1mdiff --git a/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.14 PM (1).jpeg b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.14 PM (1).jpeg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..ae91910[m
+Binary files /dev/null and b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.14 PM (1).jpeg differ
+[1mdiff --git a/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.14 PM.jpeg b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.14 PM.jpeg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..5beca02[m
+Binary files /dev/null and b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.14 PM.jpeg differ
+[1mdiff --git a/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.15 PM.jpeg b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.15 PM.jpeg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..6c9001f[m
+Binary files /dev/null and b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.15 PM.jpeg differ
+[1mdiff --git a/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.16 PM.jpeg b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.16 PM.jpeg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..f78c644[m
+Binary files /dev/null and b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.08.16 PM.jpeg differ
+[1mdiff --git a/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.42.21 PM.jpeg b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.42.21 PM.jpeg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..01ac2f0[m
+Binary files /dev/null and b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.42.21 PM.jpeg differ
+[1mdiff --git a/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.42.22 PM.jpeg b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.42.22 PM.jpeg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..5aa9835[m
+Binary files /dev/null and b/docs/screenshoots/WhatsApp Image 2026-12-04 at 12.42.22 PM.jpeg differ

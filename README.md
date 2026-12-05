@@ -39,23 +39,23 @@ Berikut beberapa tampilan aplikasi TuliB Smart Discovery.
 
 | Login | Register |
 |:---:|:---:|
-| ![Login](docs/screenshots/login.jpg) | ![Register](docs/screenshots/registrasi-akun.jpg) |
+| ![Login](docs/screenshots/login.jpeg) | ![Register](docs/screenshots/registrasi-akun.jpeg) |
 
 ### User Interface
 
 | Home Dashboard | Book Discovery |
 |:---:|:---:|
-| ![Home](docs/screenshots/beranda-pengguna.jpg) | ![Discovery](docs/screenshots/jelajahi-buku.jpg) |
+| ![Home](docs/screenshots/beranda-pengguna.jpeg) | ![Discovery](docs/screenshots/jelajahi-buku.jpeg) |
 
 | Book Search | My Collection |
 |:---:|:---:|
-| ![Search](docs/screenshots/pencarian-buku.jpg) | ![Collection](docs/screenshots/koleksi-saya.jpg) |
+| ![Search](docs/screenshots/pencarian-buku.jpeg) | ![Collection](docs/screenshots/koleksi-saya.jpeg) |
 
 ### User and Admin Profile
 
 | User Profile | Admin Profile |
 |:---:|:---:|
-| ![User Profile](docs/screenshots/profil-pengguna.jpg) | ![Admin Profile](docs/screenshots/profil-admin.jpg) |
+| ![User Profile](docs/screenshots/profil-pengguna.jpeg) | ![Admin Profile](docs/screenshots/profil-admin.jpeg) |
 
 ## Technology Stack
 

@@ -4,6 +4,7 @@ node_modules/
 
 # Expo
 .expo/
+supabase_backup/
 dist/
 web-build/
 
